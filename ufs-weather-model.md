@@ -28,18 +28,18 @@ The ufs-weather-model repository supports several UFS applications. It contains 
 | :--- | :--- |
 |ufs-weather-model        |              [https://github.com/ufs-community/ufs-weather-model](https://github.com/ufs-community/ufs-weather-model)|
 |\|── NEMS                |              [https://github.com/NOAA-EMC/NEMS](https://github.com/NOAA-EMC/NEMS) |
+|\|── CMEPS-interface | [https://github.com/NOAA-EMC/CMEPS](https://github.com/NOAA-EMC/CMEPS) |
 |\|── fv3atm                    |        [https://github.com/NOAA-EMC/fv3atm](https://github.com/NOAA-EMC/fv3atm)|
 |      └── atmos_cubed_sphere|           [https://github.com/NOAA-GFDL/GFDL_atmos_cubed_sphere](https://github.com/NOAA-GFDL/GFDL_atmos_cubed_sphere)|
 |      └──  ccpp/ccpp-framework         |      [https://github.com/NCAR/ccpp-framework](https://github.com/NCAR/ccpp-framework)|
 |      └── ccpp/ccpp-physics            |        [https://github.com/NCAR/ccpp-physics](https://github.com/NCAR/ccpp-physics)|
-|\|── DATM                        |       [https://github.com/NOAA-EMC/NEMSdatm](https://github.com/NOAA-EMC/NEMSdatm)|
-|\|── CDEPS-interface/CDEPS       |       [https://github.com/NOAA-EMC/CDEPS](https://github.com/NOAA-EMC/CDEPS)|
-|\|── WW3                         |       [https://github.com/NOAA-EMC/WW3](https://github.com/NOAA-EMC/WW3)|
-|\|── MOM6-interface/MOM6         |       [https://github.com/NOAA-EMC/MOM6](https://github.com/NOAA-EMC/MOM6)|
-|\|── CICE-interface/CICE         |        [https://github.com/NOAA-EMC/CICE](https://github.com/NOAA-EMC/CICE)|
-|\|── CMEPS-interface | [https://github.com/NOAA-EMC/CMEPS](https://github.com/NOAA-EMC/CMEPS) |
+|\|── DATM                        |      [https://github.com/NOAA-EMC/NEMSdatm](https://github.com/NOAA-EMC/NEMSdatm)|
+|\|── CDEPS-interface/CDEPS       |      [https://github.com/NOAA-EMC/CDEPS](https://github.com/NOAA-EMC/CDEPS)|
+|\|── MOM6-interface/MOM6         |      [https://github.com/NOAA-EMC/MOM6](https://github.com/NOAA-EMC/MOM6)|
+|\|── CICE-interface/CICE         |      [https://github.com/NOAA-EMC/CICE](https://github.com/NOAA-EMC/CICE)|
+|\|── WW3                         |      [https://github.com/NOAA-EMC/WW3](https://github.com/NOAA-EMC/WW3)|
 |\|── stochastic_physics          |      [https://github.com/noaa-psd/stochastic_physics](https://github.com/noaa-psd/stochastic_physics)|
-
+|\|── CMakeModules                |      [https://github.com/NOAA-EMC/CMakeModules](https://github.com/NOAA-EMC/CMakeModules)|
 
 In the table, the left column shows the component names and the right column shows the component authoritative repositories. The ufs-weather-model currently uses git submodule to manage the sub-components. Developers may need to work with several components at the same time and need to get their changes committed to the components' authoritative repositories. To do that, developers need to follow the code management practices of the authoritative repositories. Once the component authoritative repositories have been updated, the changes will be brought into the ufs-weather-model repository by its code managers.
 
